@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+logs/
+out/
+.dsh-office-*/
+.ipynb_checkpoints/
+.vscode/
+*.zip
